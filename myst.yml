@@ -1,0 +1,23 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: 45921070-911c-4c50-b931-fc96e833d83a
+  github: https://github.com/gaia-dpac-cu8/gaia-dr4-notebooks
+  # To autogenerate a Table of Contents, run "myst init --write-toc"
+  title: Gaia DR4 Notebooks
+  subtitle: Gaia DPAC CU8
+  description: A collection of examples and tutorials for the Gaia DR4 data release.
+  # keywords: []
+  # authors: []
+  # To autogenerate a Table of Contents, run "myst init --write-toc"
+  bibliography:
+    - notebooks/references.bib
+  toc:
+    - file: README.md
+    - file: CODE_OF_CONDUCT.md
+    - file: CONTRIBUTING.md
+site:
+  template: book-theme
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png
