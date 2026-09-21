@@ -10,7 +10,11 @@ requires-python = ">=3.12"
 dependencies = [
     "astropy>=8.0.1",
     "astroquery>=0.4.11",
+    "jupyter-ai>=3.2.0",
+    "jupyterlab>=4.6.3",
+    "jupyterlab-myst>=2.7.0",
     "matplotlib>=3.11.1",
+    "mystmd>=1.6.7,<1.7.0",
     "numpy>=2.5.3",
 ]
 
@@ -28,7 +32,7 @@ docs = [
   "sphinx_copybutton>=0.5",
   "sphinxcontrib-bibtex>=2.6",
   "myst-nb>=1.0",
-  "mystmd>=1.10.1",
+  "mystmd<1.7.0",
   "sphinxcontrib-serializinghtml>=2.0.0",
   "sphinx-tabs>=3.0",
   "sphinx-design>=0.6",

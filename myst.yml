@@ -23,6 +23,7 @@ project:
     - file: README.md
     - file: CODE_OF_CONDUCT.md
     - file: CONTRIBUTING.md
+    - file: notebooks/quick-guide.ipynb
 site:
   template: book-theme
   # options:
