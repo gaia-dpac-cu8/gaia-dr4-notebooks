@@ -9,6 +9,13 @@ project:
   description: A collection of examples and tutorials for the Gaia DR4 data release.
   # keywords: []
   # authors: []
+  license: CC-BY-NC-SA-4.0
+  open_access: true
+  numbering: 
+    title: false
+    heading_1: true
+    heading_2: true
+    heading_3: true
   # To autogenerate a Table of Contents, run "myst init --write-toc"
   bibliography:
     - notebooks/references.bib

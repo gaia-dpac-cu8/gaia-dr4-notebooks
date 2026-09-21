@@ -1,1 +1,9 @@
 # Gaia DR4 notebooks from CU8
+
+Collection of examples of use and exploitation of Gaia DR4 astrophysical parameters
+
+
+This repository collects notebook examples to guide users on exploiting Gaia DR4 results.
+
+These examples are varied and include queries, how to use data flags, cross-matching with internal and external catalogues, etc. 
+Many of these reproduce figures associated the Gaia DR4 papers on astrophysical parameters and beyond.
