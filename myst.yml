@@ -20,10 +20,11 @@ project:
   bibliography:
     - notebooks/references.bib
   toc:
-    - file: README.md
+    - file: notebooks/index.md
     - file: CODE_OF_CONDUCT.md
     - file: CONTRIBUTING.md
     - file: notebooks/quick-guide.ipynb
+    - file: notebooks/CU8-Notebooks-Flame.ipynb
 site:
   template: book-theme
   # options:
