@@ -26,6 +26,7 @@ project:
     - file: notebooks/quick-guide.ipynb
     - file: notebooks/CU8-Notebooks-Flame.ipynb
     - file: notebooks/CU8-Notebooks-CTTS-probability.ipynb
+    - file: notebooks/CU8-Notebooks-GSPSpec.ipynb
 site:
   template: book-theme
   # options:
