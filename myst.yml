@@ -25,6 +25,7 @@ project:
     - file: CONTRIBUTING.md
     - file: notebooks/quick-guide.ipynb
     - file: notebooks/CU8-Notebooks-Flame.ipynb
+    - file: notebooks/CU8-Notebooks-CTTS-probability.ipynb
 site:
   template: book-theme
   # options:
