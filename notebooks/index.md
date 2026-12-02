@@ -16,6 +16,18 @@ Many of these reproduce figures associated the Gaia DR4 papers on astrophysical 
 GDR4 · FLAME 
 :::
 
+:::{card} Classic T Tauri Star Probability Estimator
+:link: CU8-Notebooks-CTTS-probability.ipynb
++++ 
+GDR4 · ESP-CS 
+:::
+
+:::{card} GSP-Spec flags decoding
+:link: CU8-Notebooks-GSPSpec.ipynb
++++ 
+GDR4 · GSP-Spec
+:::
+
 ::::
 
 
